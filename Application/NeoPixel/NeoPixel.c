@@ -5,7 +5,7 @@
  * TODO: This is a stub implementation. Need actual WS2812B bit-banging code from Max.
  */
 
-#include ""NeoPixel.h""
+#include "NeoPixel.h"
 #include <ti/drivers/GPIO.h>
 #include <string.h>
 

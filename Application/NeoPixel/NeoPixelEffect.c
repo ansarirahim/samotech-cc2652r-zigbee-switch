@@ -5,8 +5,8 @@
  * TODO: This is a stub implementation.
  */
 
-#include ""NeoPixelEffect.h""
-#include ""NeoPixel.h""
+#include "NeoPixelEffect.h"
+#include "NeoPixel.h"
 
 static bool effectRunning = false;
 static uint8_t effectRed = 0;
