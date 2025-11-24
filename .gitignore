@@ -1,0 +1,55 @@
+# CCS Build Outputs
+Debug/
+Release/
+default/
+*.out
+*.hex
+*.map
+*.xml
+*.d
+*.d_raw
+*.o
+*.obj
+*.pp
+
+# CCS Settings (user-specific)
+.settings/
+.launches/
+targetConfigs/
+
+# SysConfig Generated Files (regenerated on build)
+syscfg/ti_*.c
+syscfg/ti_*.h
+syscfg/*.opt
+syscfg/*.cmd.*
+syscfg/*.xs
+syscfg/*.d
+syscfg/*.d_raw
+syscfg/*.o
+
+# Temporary Files
+*.tmp
+*.bak
+*.swp
+*~
+
+# IDE Specific
+.vscode/
+.idea/
+
+# Build Artifacts
+*.a
+*.lib
+*.lst
+
+# Log Files
+*.log
+
+# OS Specific
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Backup Files
+*.orig
+*.rej

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<?ccsproject version="1.0"?>
+<projectOptions>
+	<ccsVariant value="0:Eclipse-based"/>
+	<ccsVersion value="12.8.0"/>
+	<deviceVariant value="Cortex M.CC2652R1F"/>
+	<deviceFamily value="TMS470"/>
+	<deviceEndianness value="little"/>
+	<codegenToolVersion value="TICLANG_3.2.2.LTS"/>
+	<isElfFormat value="true"/>
+	<connection value="common/targetdb/connections/TIXDS110_Connection.xml"/>
+	<rts value=""/>
+	<createSlaveProjects value=""/>
+	<ignoreDefaultDeviceSettings value="true"/>
+	<ignoreDefaultCCSSettings value="true"/>
+	<templateProperties value="id=zr_genericapp_CC26X2R1_LAUNCHXL_tirtos7_ticlang.projectspec.zr_genericapp_CC26X2R1_LAUNCHXL_tirtos7_ticlang,buildProfile=release,isHybrid=true"/>
+	<origin value="C:\ti\simplelink_cc13xx_cc26xx_sdk_8_31_00_11\examples\rtos\CC26X2R1_LAUNCHXL\zstack\zr_genericapp\tirtos7\ticlang\zr_genericapp_CC26X2R1_LAUNCHXL_tirtos7_ticlang.projectspec"/>
+	<filesToOpen value="README.html"/>
+</projectOptions>
